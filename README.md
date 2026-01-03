@@ -112,3 +112,5 @@ Projects hosted outside GitHub are also welcome.
 If you find a discrepancy in the list please feel free to raise an issue or a PR.
 
 (Please, check twice that you have picked the correct category and added the project according to alphabetical order.)
+
+* [Vedika API](https://vedika.io) - AI-powered Vedic astrology REST API with 108+ endpoints, multi-language support, and free sandbox for developers.
